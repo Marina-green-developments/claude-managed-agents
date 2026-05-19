@@ -22,7 +22,7 @@
     "db:migrate:remote": "wrangler d1 migrations apply claude-managed-agents-db --remote"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.9.0",
+    "@cloudflare/vitest-pool-workers": "^0.16.7",
     "@types/node": "^24.12.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
@@ -31,7 +31,7 @@
     "typescript": "^5.9.3",
     "vite": "^6.0.0",
     "vitest": "^3.0.0",
-    "wrangler": "^4.76.0"
+    "wrangler": "^4.90.1"
   },
   "cloudflare": {
     "bindings": {
